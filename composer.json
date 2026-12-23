@@ -27,7 +27,7 @@
         "maatwebsite/excel": "^4.0",
         "sentry/sentry-laravel": "^4.31",
         "spatie/laravel-activitylog": "^4.12",
-        "spatie/laravel-data": "^4.23",
+        "spatie/laravel-data": "^4.24",
         "tpetry/laravel-query-expressions": "^1.6",
         "typesense/typesense-php": "^6.1"
     },
